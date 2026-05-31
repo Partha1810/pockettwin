@@ -1,0 +1,13 @@
+[
+  {
+    "image": "captured.jpg",
+    "prediction": "defective",
+    "confidence": "92.77%",
+    "status": "FAULT DETECTED",
+    "timestamp": "2026-05-31 13:47:03",
+    "all_scores": {
+      "defective": "92.77%",
+      "good": "7.23%"
+    }
+  }
+]
